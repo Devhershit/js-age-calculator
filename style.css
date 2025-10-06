@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4203a9, #90bafc);
+    color: #fff;
+    padding: 10px;
+    position: relative;
+}
+.navbar{
+    width: 100%;
+    max-width: 600px;   
+    margin-top: 10px;
+}
+.navbar h1{
+    font-size: 500px;
+    margin-left: 100px;
+    font-weight: 600;
+    text-align: center;
+    display: flex;
+    cursor: pointer;
+
+}
+.navbar h2{
+    font-size: 50px;
+    margin-left: 100px;
+    font-weight: 600;
+   margin-bottom: 100px;
+    cursor: pointer;
+    color: black;
+    display: flex;
+    text-align: center;
+
+}
+
+.date-panel{
+    position: absolute;
+    top: 40px;
+    right: 20px;
+    width: 340px;
+    padding: 20px 16px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.date-panel h4{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #fff;
+    text-align: left;
+}
+
+.date-fields{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.date-fields input{
+    height: 44px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    padding: 0 12px;
+    font-size: 16px;
+    color: #1b1b1b;
+}
+
+.date-fields input::placeholder{
+    color: #7a7a7a;
+}
+
+.calc-btn{
+    width: 100%;
+    height: 46px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #fff700a1, #ff81b8ce, #90bafc);
+    color: #1b1b1b;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+}
+
+.calc-btn:hover{
+    filter: brightness(1.05);
+}
+.navbar h1 .age{
+    font-size: 0.35em;
+    color: black;
+    display: flex;
+    text-align: center;
+    margin-top: 150px;
+    background: linear-gradient(135deg, #fff700, #f20069, #90bafc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient 15s ease infinite;
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient 15s ease infinite;
+    background-size: 400% 400%;
+}
+.navbar h3{
+    font-size: 50px;
+    margin-left: 300px;
+    font-weight: 600;
+    cursor: pointer;
+    color: black;
+    display: flex;
+    text-align: center;
+    background: linear-gradient(135deg, #fff700, #f20069, #90bafc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient 15s ease infinite;
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient 15s ease infinite;
+    background-size: 400% 400%;
+}
